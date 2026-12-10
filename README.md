@@ -18,7 +18,7 @@ After understanding, preparing, and modeling my data,  I write up a basic report
 
 REPORT
 
-The original dataset had extreme outliers (vehicles priced at $0 and $135M) . After data Cleaning, correlations became strong and meaningful. This demonstrates the importance of data quality in analysis.
+The original dataset had extreme outliers (vehicles priced at $0 and $135M) . After data cleaning, correlations became strong and meaningful. This demonstrates the importance of data quality in analysis.
 
 After rigorous testing of multiple modeling approaches such as Linear Regression, Ridge, Sequential Feature Selection approach, and Lasso models , I strongly recommend implementing the full 8-feature Ridge Regression model with alpha=50.0  for dealership's pricing operations. This model achieves the best balance of accuracy and stability with a test MSE of $77,616,447,. While the Sequential Feature Selection approach identified four core features and produced a simpler model, it resulted in a notably higher test MSE of $79,366,218. The full-feature Ridge, Lasso ($77,616,089 MSE), and Linear Regression ($77,616,123 MSE) models perform virtually identically, but Ridge's regularization provides the most robust protection against overfitting while maintaining all predictive features. The minimal gap between training MSE ($74.3 million) and testing MSE ($77.6 million) across all full-feature models demonstrates excellent generalization capability, meaning used cars dealerships  can confidently apply these predictions to new inventory without fear of systematic pricing errors.
 
