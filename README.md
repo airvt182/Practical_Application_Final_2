@@ -2,7 +2,7 @@
 
 OVERVIEW
 
-In this repository, I explored a dataset from Kaggle. My main goal for this project was to understand what factors make a car more or less expensive. As a result of my analysis, I provided clear recommendations to your client—a used car dealership—as to what consumers value in a used car. To accomplish the task, in these practical applications, I applied the CRISP-DM methodology . This methodology gives a process for working through a data problem.
+In this repository, I explored a dataset from Kaggle. My main goal for this project was to understand what factors make a car more or less expensive. As a result of my analysis, I provided clear recommendations to my client—a used car dealership—as to what consumers value in a used car. To accomplish the task, in these practical applications, I applied the CRISP-DM methodology . This methodology gives a process for working through a data problem.
 
 
 DATA
